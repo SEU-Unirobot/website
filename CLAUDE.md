@@ -6,12 +6,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 东南大学 RoboCup 校队官网（SEU-Unirobot）。VitePress 静态站点 + Cloudflare Pages 自动构建部署，面向招新、校赛与合作的对外展示网站。
 
-## Repository Status (2026-08-26)
+## Repository Status (2026-09-02)
 
 - 2026-08-26 上线：Phase 0-5 完成，生产地址 https://website-9hs.pages.dev
 - **公开仓库**，remote = git@github.com:SEU-Unirobot/website.git（GitHub org：SEU-Unirobot）
 - 未绑定自定义域名（规划 Phase 6，可选，pages.dev 可长期使用）
-- **下一阶段**：文字内容完善（队伍简介、校赛说明、招商页等占位填真内容）+ 前端显示优化
+- 2026-09-02：队史资料调研沉淀完成（Docs/ 本地文档，不入库）：2003 建队 → 仿真/救援 2008-2011 世界冠军 → Kidsize 2012 起步、2016/2017 世界杯八强、2019 RCAP 亚军 → 刘川 2020 平台服役至今
+- **下一阶段**：① 团队页"发展历程"板块实施（五阶段史 + 简洁/精美双显示模式，设计文档 `Docs/2026-09-02_团队页历史板块设计.md`）② 其余占位页填真内容
 
 ## Directory Structure
 
